@@ -2,38 +2,46 @@
 
 ### AI Product Engineer | Full-Stack SaaS Builder
 
-I build software products that solve real problems — from early product discovery and system architecture to implementation and verification.
+I build software products that solve real problems — from product discovery and system architecture to implementation, testing and verification.
 
-My focus is building reliable, scalable software with modern web technologies and AI-assisted engineering workflows.
+My focus is building reliable, maintainable software with modern web technologies and AI-assisted engineering workflows.
 
-### What I work with
+### Technical Focus
 
 - **Frontend:** React, TypeScript, JavaScript, HTML, CSS
-- **Backend:** Supabase, PostgreSQL
-- **Engineering:** SaaS Architecture, API Design, System Design
-- **Approach:** AI-assisted development, product engineering, evidence-driven verification
+- **Backend & Data:** Supabase, PostgreSQL, API design
+- **Product Engineering:** SaaS architecture, system design, requirements engineering
+- **Quality:** Security-minded development, maintainability, testing and evidence-driven verification
+- **Workflow:** AI-assisted engineering with human review and deliberate technical decisions
 
-### Selected Projects
+### Project Portfolio
 
-**CampusCribs**  
-A student accommodation platform designed to help students discover hostels, make reservations and connect with accommodation managers.
+A selection of products and engineering work.
 
-**AI Studio Launchpad**  
-My professional engineering headquarters and portfolio, built around product thinking, software architecture and production-oriented development.
+#### CampusCribs — Student Accommodation Platform
 
-**StyleFlow**  
-A fashion-retail SaaS concept designed around inventory, omnichannel commerce and retailer operations.
+A platform designed to help students discover accommodation, explore hostel options, make reservations and connect with accommodation managers.
 
-### Engineering Philosophy
+**Public case study:** [View the CampusCribs case study](https://github.com/nas4pf10-ship-it/campuscribs-case-study-public)
+
+#### StyleFlow — Fashion Retail SaaS
+
+A fashion-retail operations product concept focused on inventory, commerce workflows and the needs of boutique retailers. Currently under active development.
+
+#### AI Studio Launchpad — Product Engineering Workspace
+
+A workspace for organizing product ideas, engineering workflows and the development of software products.
+
+### How I Engineer
 
 - Architecture before implementation.
 - Real functionality over mock demonstrations.
-- Security and maintainability from the beginning.
-- Clear specifications and measurable verification.
-- Build products that create practical value.
+- Security and maintainability considered from the beginning.
+- Clear specifications, deliberate trade-offs and measurable verification.
+- Practical products built around real user needs.
 
-### Let's Connect
+### Collaboration
 
-Open to meaningful collaborations, software engineering opportunities and interesting product ideas.
+Open to meaningful collaborations, software engineering opportunities and interesting product challenges.
 
 **Building with purpose. Engineering with discipline.**
